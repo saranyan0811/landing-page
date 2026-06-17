@@ -51,3 +51,7 @@ footer{
         max-width:200px;
     }
 }
+.dark{
+    background-color: black;
+    color: white;
+}
